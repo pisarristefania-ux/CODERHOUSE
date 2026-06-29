@@ -1,0 +1,15 @@
+-- Tabla para guardar la información básica de cada cliente
+CREATE TABLE clientes (
+    id_cliente INT, -- Número entero para identificar a cada cliente
+    nombre VARCHAR(100), -- Texto de hasta 100 caracteres para el nombre
+    perfil_bio TEXT, -- Texto largo para notas o información adicional
+    fecha_registro DATE -- Guarda solamente la fecha de registro
+);
+
+-- Tabla para guardar la información de los productos
+CREATE TABLE productos (
+    id_producto INT, -- Número entero para identificar cada producto
+    descripcion VARCHAR(255), -- Texto de hasta 255 caracteres para describir el producto
+    precio DECIMAL(10, 2), -- Dinero: hasta 10 dígitos y 2 decimales
+    esta_activo BIT -- 1 significa que está a la venta y 0 que no está activo
+);
